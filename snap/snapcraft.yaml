@@ -1,5 +1,5 @@
 name: knot-resolver-gael
-version: "v5.7.9"
+version: "v5.7.9-20261205"
 base: core24
 summary: Knot Resolver
 description: |
